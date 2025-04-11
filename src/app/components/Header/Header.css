@@ -1,0 +1,149 @@
+/* Header styles */
+.site-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  padding: 20px 0;
+  transition: all 0.3s ease;
+  background: transparent;
+}
+.logo{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.site-header.scrolled {
+  background: rgba(0, 21, 57, 0.95);
+  box-shadow: 0 1px 10px rgba(0, 0, 0, 0.1);
+  padding: 15px 0;
+}
+.hamberger{
+  display: flex;
+  flex-direction: column;
+  gap:4px;
+  cursor: pointer;
+  justify-content: center;
+  align-content: center;
+}
+.hamberger span{
+  width: 30px;
+  height: 2px;
+  background-color: white;
+  transition: 0.3s;
+}
+
+.header-container {
+  width: 100%;
+  /*margin: 0 auto;*/
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: 4fr 1fr 4fr;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo img {
+  height: 50px;
+  width: auto;
+}
+
+.main-nav ul {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+}
+
+.main-nav li {
+  position: relative;
+  justify-content: center;
+  display: flex
+;
+}
+
+.main-nav a {
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  transition: color 0.3s ease;
+}
+
+.main-nav a:hover {
+  color: #e4af4c;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  justify-content: right;
+}
+
+.explore-info a, 
+.contact a {
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  transition: color 0.3s ease;
+}
+
+.explore-info a:hover, 
+.contact a:hover {
+  color: #e4af4c;
+}
+
+.btn-talk {
+  display: inline-block;
+  padding: 10px 25px;
+  border: 1px solid #f1f1f1;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+}
+
+.btn-talk:hover {
+  background-color: #e4af4c;
+  color: #001845;
+}
+
+/* Media Queries */
+@media (max-width: 1200px) {
+  .main-nav ul {
+    gap: 15px;
+  }
+  .main-nav a{
+    font-size: 12px;
+  }
+  
+  .main-nav a,
+  .explore-info a, 
+  .contact a {
+    font-size: 12px;
+  }
+  
+  .btn-talk {
+    padding: 8px 20px;
+    font-size: 12px;
+  }
+}
+.main-nav{
+  display: flex;
+  justify-content: center;
+}
+
+@media (max-width: 768px) {
+  .main-nav {
+    display: none;
+  }
+  
+  .header-right {
+    display: none;
+  }
+} 

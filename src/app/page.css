@@ -1,0 +1,15 @@
+/* Home Page Styles */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px; /* Adjust this value based on your header height */
+}
+
+.home-page {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+/* Scroll Target Styles */
+#home, #intro, #about, #what-we-do, #philosophy, #contact {
+  scroll-margin-top: 80px; /* Ensures content doesn't hide under fixed header */
+}
