@@ -19,7 +19,7 @@
 
 /* Top Navigation */
 .top-navigation {
-  padding: 25px 0;
+  padding: 35px 0;
 }
 
 .nav-container {
@@ -69,12 +69,17 @@
   text-align: center;
   gap: 10px;
 }
-
-.contact-info p {
-  font-size: 14px;
-  color: #ffffff;
-  margin: 0;
+.tel{
+  font-size: 20px;
+  font-weight: 700;
+  margin-top: 20px;
 }
+
+/*.contact-info p {*/
+/*  font-size: 14px;*/
+/*  color: #ffffff;*/
+/*  margin: 0;*/
+/*}*/
 
 /* Newsletter */
 .newsletter-wrapper {
@@ -87,12 +92,12 @@
 .newsletter-content {
   display: flex;
   align-items: center;
-  padding: 20px;
+  padding:  15px;
   justify-content: center;
   background-color: #ffffff;
-  border-left: 1px solid rgb(0,0,0,0.5);
-  border-top: 1px solid rgb(0,0,0,0.5);
-  border-bottom: 1px solid rgb(0,0,0,0.5);
+  border-left: 1px solid rgb(0,0,0,0.1);
+  border-top: 1px solid rgb(0,0,0,0.1);
+  border-bottom: 1px solid rgb(0,0,0,0.1);
 }
 
 .envelope-icon {
@@ -100,24 +105,27 @@
 }
 
 .envelope-icon img {
-  width: 24px;
+  width: 30px;
   height: auto;
 }
 
 .newsletter-text {
   font-size: 14px;
   color: #333333;
-  width: 50%;
+  font-weight: 300;
+  width: 70%;
 }
-
+.strong{
+  font-weight: 700;
+}
 .subscribe-button-container {
-  /*background-color: #c8a45e;*/
+  /*background-color: var(--primary);*/
   text-align: center;
   display: flex;
   height: 100%;
-  padding: 20px;
+  padding: 15px;
   justify-content: center;
-  border: 1px solid  rgb(0,0,0,0.5);
+  border: 1px solid  rgb(0,0,0,0.1);
 }
 
 .subscribe-btn {
@@ -133,6 +141,7 @@
   /* font-weight: 600; */
   transition: background-color .3s;
   position: relative;
+  font-weight: 500;
 }
 .subscribe-btn::before{
   content: '';
@@ -167,17 +176,17 @@
   font-size: 16px;
   transition: color 0.3s ease;
   text-decoration: none;
-  border-right: 1px solid rgb(0,0,0,0.5);
-  border-top: 1px solid rgb(0,0,0,0.5);
-  border-bottom: 1px solid rgb(0,0,0,0.5);
+  border-right: 1px solid rgb(0,0,0,0.1);
+  border-top: 1px solid rgb(0,0,0,0.1);
+  border-bottom: 1px solid rgb(0,0,0,0.1);
 }
 
 .social-icon:hover {
-  color: #c8a45e;
+  color: var(--primary);
 }
 .newsletter-container {
   display: grid;
-  grid-template-columns: 6fr 6fr 1fr 1fr 1fr 1fr 1fr;
+  grid-template-columns: 1fr 1fr 1fr;
   align-items: center;
   flex-direction: row;
   justify-content: space-between;
@@ -196,9 +205,12 @@
 .footer-bottom-line{
   width: 80%;
   height: 5px;
-  background: #c8a45e;
+  background: var(--primary);
   display: flex;
   margin: 0 auto;
+}
+.social-icon-container-mobile{
+  display: none;
 }
 
 
@@ -209,7 +221,7 @@
   align-items: center;
   gap: 10px;
   margin: 0 auto;
-  padding: 20px 0;
+  padding: 30px 0;
   display: flex
 ;
   width: 80%;
@@ -229,7 +241,7 @@
 }
 
 .footer-links a:hover {
-  color: #ffffff;
+  color: var(--primary  );
 }
 
 .footer-links .separator {
@@ -241,8 +253,49 @@
   color: rgba(0, 0, 0, 0.5);
   text-align: center;
 }
+.social-icon-container{
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+  height: 100%;
+}
+@media (max-width: 1028px) {
+  .top-navigation a{
+    font-size: 12px;
+  }
+  .newsletter-text{
+    font-size: 10px;
+  }
+  .footer-links a{
+    font-size: 10px;
+  }
+  .footer-links{
+    gap: 5px;
+  }
+  .newsletter-container{
+    grid-template-columns: 1fr 1fr;
+  }
+  .social-icon-container{
+    display: none;
+  }
+  .social-icon-container-mobile{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+    height: 100%;
+    margin: 0 auto;
+    padding: 20px 0;
+    /*display: flex*/;
+    width: 80%;
+  }
+  .social-icon{
+    height: 50px;
+    border: none;
+  }
+}
 
 @media (max-width: 768px) {
+  .top-navigation a{
+    font-size: 10px;
+  }
   .nav-container {
     flex-direction: column;
     gap: 15px;
@@ -260,9 +313,9 @@
     flex-direction: column;
     text-align: center;
     padding: 15px;
-    border-left: 1px solid rgb(0,0,0,0.5);
-    border-top: 1px solid rgb(0,0,0,0.5);
-    border-bottom: 1px solid rgb(0,0,0,0.5);
+    border-left: 1px solid rgb(0,0,0,0.1);
+    border-top: 1px solid rgb(0,0,0,0.1);
+    border-bottom: 1px solid rgb(0,0,0,0.1);
   }
 
   .envelope-icon {
@@ -277,5 +330,17 @@
   .social-icon {
     flex: 1;
     min-width: 40px;
+  }
+  .footer-bottom{
+    flex-direction: column;
+  }
+  .newsletter-container{
+    grid-template-columns: 1fr;
+  }
+  .newsletter-content {
+    border: 1px solid rgb(0,0,0,0.1)  ;
+  }
+  .subscribe-button-container{
+    border: 1px solid rgb(0,0,0,0.1) ;
   }
 }

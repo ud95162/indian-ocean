@@ -1,7 +1,8 @@
 /* About Section */
 .about-section {
-  padding: 80px 0;
-  /*background-color: #ffffff;*/
+  /*padding: 80px 0;*/
+  padding-bottom: 80px;
+  background-color: #f9f9f9;
   position: relative;
 }
 
@@ -15,11 +16,13 @@
 .feature-container{
   display: flex;
   flex-direction: column;
+  gap:30px;
+  /*justify-content: space-between;*/
 }
 .about-grid {
   display: grid;
   grid-template-columns: 1fr 3fr;
-  gap: 50px;
+  /*gap: 50px;*/
   /*margin-bottom: 80px;*/
 }
 
@@ -34,8 +37,9 @@
   font-size: 2.5rem;
   font-weight: 700;
   line-height: 1.1;
-  margin-bottom: 30px;
-  color: #001845;
+  /*margin-bottom: 30px;*/
+  color: #47414d;
+  width: 70%;
 }
 
 .about-title span {
@@ -44,23 +48,25 @@
 }
 
 .about-text {
-  font-size: 1rem;
+  font-size: 14px;
   line-height: 1.7;
+text-align: justify;
+  width: 80%;
   color: #666;
   margin-bottom: 30px;
 }
 .about-explore-btn {
   display: inline-flex;
   align-items: center;
-  background-color: #c8a45e;
+  background-color: var(--primary);
   color: #fff;
-  padding: 12px 25px;
+  padding: 12px 30px;
   font-size: 0.9rem;
   font-weight: 600;
   transition: all 0.3s ease;
 }
 .about-content{
-  border-right: 1px solid rgb(0,0,0,0.2);
+  border-right: 1px solid rgb(0,0,0,0.1);
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -72,7 +78,7 @@
 }
 
 .about-explore-btn:hover {
-  background-color: #c8a45e;
+  background-color: var(--primary);
   color: #ffffff;
 }
 
@@ -92,8 +98,17 @@
   padding: 30px 20px;
   display: flex;
   flex-direction: column;
-  justify-content: center;
+  justify-content: flex-start;
   align-items: center;
+}
+
+.feature-header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+  width: 100%;
+  justify-content: center;
 }
 
 .feature-icon {
@@ -134,9 +149,22 @@
     grid-template-columns: 1fr;
     gap: 40px;
   }
-  
+  .about-content{
+    align-items: center;
+  }
+  .about-title{
+    width: 100%;
+    text-align: center;
+
+  }
   .about-features {
     grid-template-columns: repeat(3, 1fr);
+  }
+  .about-content{
+    border: none ;
+  }
+  .feature-item {
+    border: none !important;
   }
 }
 
@@ -144,4 +172,16 @@
   .about-features {
     grid-template-columns: 1fr;
   }
+  .about-content{
+    align-items: center;
+  }
+  .about-explore-btn{
+    padding: 3px 10px;
+    font-size: 9px;
+  }
+  .arrow{
+    width: 10px;
+  }
+
+
 } 

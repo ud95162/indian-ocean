@@ -6,6 +6,7 @@
   background-size: contain;
   /*background-position: center;*/
   background-repeat: no-repeat;
+  height: 80vh;
 }
 
 .industrial-container {
@@ -13,25 +14,35 @@
   margin: 0 auto;
   padding: 0 20px;
   position: relative;
+  /*color: var(--primary);*/
 }
 
 .section-title {
   font-size: 2.5rem;
-  color: #001845;
+  color: white;
   text-align: center;
-  margin-bottom: 60px;
+  margin-bottom: 20px;
   font-weight: 700;
 }
 .section-subtitle{
   text-align: center;
+  color: white;
 
 }
 
-.industries-grid-container{
+.industries-grid-container {
   margin: 0 auto;
   width: 80%;
   position: relative;
+  overflow: hidden;
 }
+
+.industries-grid {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+  width: 100%;
+}
+
 .careosal-container{
   position: absolute;
   right: 5%;
@@ -98,7 +109,7 @@
   align-items: center;
   /*background-color: #e4af4c;*/
   color: #001845;
-  padding: 12px 25px;
+  /*padding: 12px 25px;*/
   font-size: 0.9rem;
   font-weight: 600;
 }
@@ -108,8 +119,8 @@
 }
 
 .explore-btn:hover {
-  background-color: #001845;
-  color: #ffffff;
+  /*background-color: #001845;*/
+  /*color: #ffffff;*/
 }
 
 .arrow-container span{
@@ -118,18 +129,10 @@
 .arrow-container-right span{
   font-size: 12px;
 }
-.industries-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 30px;
-}
-
 .industry-card {
-  background-color: #ffffff;
-  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
-  overflow: hidden;
+  flex: 0 0 33.333%;
+  padding: 0 7.5px;
   transition: all 0.3s ease-in-out;
-  cursor: pointer;
 }
 
 .industry-card:hover {
@@ -138,7 +141,7 @@
 }
 
 .industry-image {
-  height: 250px;
+  /*height: 250px;*/
   overflow: hidden;
 }
 
@@ -154,8 +157,11 @@
 }
 
 .industry-content {
-  padding: 30px;
+  padding: 30px 50px;
   transition: all 0.3s ease;
+  display: grid;
+  grid-template-rows: 30px 70px 90px 40px;
+  background: white;
 }
 
 .industry-card:hover .industry-content {
@@ -172,15 +178,15 @@
 
 .industry-title {
   font-size: 1.3rem;
-  color: #001845;
+  color: #060606;
   margin-bottom: 15px;
   font-weight: 700;
-  min-height: 60px;
+  min-height: 30px;
   transition: color 0.3s ease;
 }
 
 .industry-card:hover .industry-title {
-  color: #003399;
+  color: #333333;
 }
 
 .industry-text {
@@ -196,7 +202,7 @@
   display: inline-flex;
   align-items: center;
   color: #001845;
-  padding: 12px 25px;
+  /*padding: 12px 25px;*/
   font-size: 0.9rem;
   font-weight: 600;
   transition: all 0.3s ease;
@@ -235,24 +241,21 @@
   background-color: #ccc;
 }
 
+/* Medium screens (tablets) */
 @media (max-width: 1024px) {
-  .industries-grid {
-    grid-template-columns: repeat(2, 1fr);
-    gap: 20px;
+  .industry-card {
+    flex: 0 0 50%;
   }
   
   .industries-grid-container {
     width: 90%;
   }
-  
-  .careosal-container {
-    right: 2%;
-  }
 }
 
+/* Small screens (mobile) */
 @media (max-width: 768px) {
-  .industries-grid {
-    grid-template-columns: 1fr;
+  .industry-card {
+    flex: 0 0 100%;
   }
   
   .industries-grid-container {
@@ -261,15 +264,16 @@
   
   .careosal-container {
     position: relative;
-    right: auto;
-    bottom: auto;
+    right: 0;
+    bottom: 0;
     margin-top: 20px;
+    display: flex;
+    justify-content: center;
   }
   
   .carosal-content-container {
     flex-direction: row;
-    justify-content: center;
-    margin-top: 10px;
+    gap: 20px;
   }
   
   .carousel-indicators {
@@ -278,6 +282,9 @@
   
   .section-title {
     margin-bottom: 30px;
+  }
+  .industries-section{
+    background-size: auto;
   }
 }
 

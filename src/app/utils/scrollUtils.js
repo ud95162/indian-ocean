@@ -30,12 +30,22 @@ export const scrollToSection = (id) => {
  */
 export const handleNavigation = (e, id) => {
   e.preventDefault();
-  
-  // If we're already on the home page, just scroll
-  if (window.location.pathname === '/') {
-    scrollToSection(id);
-  } else {
-    // Otherwise navigate to home page with the hash
-    window.location.href = `/#${id}`;
+  if(id === 'home') {
+    window.location.href = `/`;
   }
+  else{
+    if (window.location.pathname === '/') {
+      window.location.href = `/#${id}`;
+      scrollToSection(id);
+
+
+
+    } else if (window.location.pathname.includes('/legal')) {
+      window.location.href = `/#${id}`;
+      scrollToSection(id);
+    }
+
+  }
+  // If we're already on the home page, just scroll
+
 }; 

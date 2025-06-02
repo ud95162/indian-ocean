@@ -1,0 +1,100 @@
+.legalPagesContainer {
+    max-width: 1200px;
+    margin: 150px auto 50px;
+    padding: 0 1rem;
+}
+
+.tabsContainer {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 2rem;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.tabButton {
+    padding: 1rem 2rem;
+    border: none;
+    background: none;
+    font-size: 1.1rem;
+    font-weight: 500;
+    color: #666;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.tabButton:hover {
+    color: #000;
+}
+
+.tabButton.active {
+    color: #000;
+}
+
+.tabButton.active::after {
+    content: '';
+    position: absolute;
+    bottom: -1px;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background-color: #000;
+}
+
+.contentContainer {
+    min-height: 500px;
+}
+
+.tabContent {
+    animation: fadeIn 0.3s ease-in;
+}
+
+.tabContent h1 {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+    color: #333;
+}
+
+.tabContent h2 {
+    font-size: 1.3rem;
+    margin: 1.5rem 0 1rem;
+    color: #444;
+}
+
+.tabContent p {
+    margin-bottom: 1rem;
+    line-height: 1.6;
+    color: #666;
+}
+
+.tabContent ul {
+    margin: 1rem 0;
+    padding-left: 2rem;
+}
+
+.tabContent li {
+    margin-bottom: 0.5rem;
+    line-height: 1.6;
+    color: #666;
+}
+
+.effectiveDate {
+    color: #888;
+    font-style: italic;
+    margin-bottom: 2rem;
+}
+
+.faqSection {
+    max-width: 800px;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+} 

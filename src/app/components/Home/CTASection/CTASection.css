@@ -1,7 +1,7 @@
 /* CTA Section */
 .cta-section {
   padding: 100px 0;
-  margin: 100px 50px;
+  margin: 150px 50px;
   background-image: url('/images/bg2.jpg');
   background-size: cover;
   background-position: center;
@@ -41,18 +41,37 @@
 }
 
 .cta-subtitle {
-  font-size: 1rem;
-  margin-bottom: 20px;
+  font-size: 12px;
+  margin-bottom: 10px;
   font-weight: 500;
 }
 
+.cta-title{
+  font-size: 30px;
+  font-weight: 700;
+  margin-bottom: 30px;
+}
+@media (max-width: 1028px) {
+  .cta-section{
+    background-size: cover;
+    margin: 10px 0;
+    height: 30vh;
+
+  }
+
+}
 
 @media (max-width: 768px) {
+
   .cta-title {
-    font-size: 1.5rem;
+    font-size: 16px;
   }
+  .cta-subtitle{
+    font-size: 9px;
+  }
+
   
   .cta-section {
-    margin: 50px 20px;
+    /*margin: 50px 20px;*/
   }
 } 

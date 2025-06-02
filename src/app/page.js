@@ -28,7 +28,7 @@ export default function Home() {
       <div id="philosophy">
         <PhilosophySection />
       </div>
-      <div id="contact">
+      <div id="partner">
         <CTASection />
       </div>
     </main>

@@ -1,7 +1,7 @@
 /* Philosophy Section */
 .philosophy-section {
   padding: 80px 0;
-  background-color: #ffffff;
+  background-color: var(--background);
 }
 
 .container {
@@ -17,7 +17,7 @@
   width: 80%;
   display: grid;
   grid-template-columns: 1fr 1fr;
-  border-bottom: 3px solid #c8a45e;
+  border-bottom: 3px solid var(--primary);
 }
 
 .philosophy-subtitle {
@@ -29,15 +29,16 @@
 }
 .philosophy-content-title{
 
-  width: 60%;
+  width: 70%;
 }
 
 .philosophy-title {
-  font-size: 2.5rem;
-  color: #001845;
+  font-size: 40px;
+  color: #47414d;
+  /*color: #001845;*/
   text-align: left;
   /*margin-bottom: 60px;*/
-  font-weight: 700;
+  font-weight: 600;
 }
 
 .philosophy-grid {
@@ -50,16 +51,16 @@
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  border-left: 1px solid rgb(0,0,0,0.3);
-  border-top: 1px solid rgb(0,0,0,0.3);
-  border-right: 1px solid rgb(0,0,0,0.3);
+  border-left: 1px solid rgb(0,0,0,0.1);
+  border-top: 1px solid rgb(0,0,0,0.1);
+  border-right: 1px solid rgb(0,0,0,0.1);
 
 }
 .philosophy-item {
   padding: 20px;
   /*border-left: 1px solid black;*/
-  border-top: 1px solid rgb(0,0,0,0.3);
-  border-right: 1px solid rgb(0,0,0,0.3);
+  border-top: 1px solid rgb(0,0,0,0.1);
+  border-right: 1px solid rgb(0,0,0,0.1);
 }
 
 .philosophy-icon {
@@ -74,13 +75,39 @@
 .philosophy-item-title {
   font-size: 1rem;
   color: #001845;
-  font-weight: 400;
+  font-weight: 500;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 @media (max-width: 1024px) {
+  .philosophy-content{
+    grid-template-columns: 1fr;
+  }
+  .philosophy-content-container{
+    padding: 30px 0;
+  }
+  .philosophy-content-title{
+    width: 100%;
+  }
+  .philosophy-subtitle{
+    text-align: center;
+  }
+  .philosophy-title{
+    text-align: center;
+  }
+  .philosophy-item{
+    border-left: 1px solid rgb(0,0,0,0.1);
+  }
   .philosophy-grid {
     grid-template-columns: repeat(2, 1fr);
-    gap: 20px;
+
+    /*gap: 20px;*/
+  }
+  .philosophy-item{
+    display: grid;
+    grid-template-rows: 50px 50px;
   }
 }
 

@@ -5,7 +5,7 @@
   left: 0;
   width: 100%;
   z-index: 1000;
-  padding: 20px 0;
+  padding: 30px 0;
   transition: all 0.3s ease;
   background: transparent;
 }
@@ -15,11 +15,16 @@
   justify-content: center;
   align-items: center;
 }
+.mobile-logo{
+  display: none;
+}
+
+
 
 .site-header.scrolled {
   background: rgba(0, 21, 57, 0.95);
   box-shadow: 0 1px 10px rgba(0, 0, 0, 0.1);
-  padding: 15px 0;
+  padding: 30px 0;
 }
 .hamberger{
   display: flex;
@@ -45,9 +50,30 @@
   align-items: center;
   justify-content: space-between;
 }
+.dropdown-menu{
+  position: absolute;
+  top: 100%;
+  right: 0;
+  width: 100vw;
+  background-color: white;
+  border-radius: 4px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+  margin-top: 0px;
+  overflow: hidden;
+  /*width: 100vw;*/
+}
+.dropdown-menu ul li{
+  padding: 10px;
+  /*text-align: right;*/
+  font-size: 14px;
+}
+.dropdown-menu ul li:hover{
+  background: #666666;
+}
 
 .logo img {
-  height: 50px;
+  /*height: 50px;*/
   width: auto;
 }
 
@@ -60,13 +86,14 @@
 .main-nav li {
   position: relative;
   justify-content: center;
-  display: flex
-;
+  display: flex;
+  align-items: center;
+
 }
 
 .main-nav a {
   color: #ffffff;
-  font-size: 14px;
+  font-size: 12px;
   font-weight: 500;
   letter-spacing: 0.5px;
   transition: color 0.3s ease;
@@ -83,16 +110,16 @@
   justify-content: right;
 }
 
-.explore-info a, 
+.explore-info a,
 .contact a {
   color: #ffffff;
-  font-size: 14px;
+  font-size: 12px;
   font-weight: 500;
   letter-spacing: 0.5px;
   transition: color 0.3s ease;
 }
 
-.explore-info a:hover, 
+.explore-info a:hover,
 .contact a:hover {
   color: #e4af4c;
 }
@@ -102,15 +129,18 @@
   padding: 10px 25px;
   border: 1px solid #f1f1f1;
   color: #ffffff;
-  font-size: 14px;
+  font-size: 12px;
   font-weight: 500;
   letter-spacing: 0.5px;
   transition: all 0.3s ease;
 }
 
 .btn-talk:hover {
-  background-color: #e4af4c;
+  background-color: var(--primary);
   color: #001845;
+}
+.menu-container{
+  display: none;
 }
 
 /* Media Queries */
@@ -119,15 +149,15 @@
     gap: 15px;
   }
   .main-nav a{
-    font-size: 12px;
+    font-size: 8px;
   }
-  
+
   .main-nav a,
-  .explore-info a, 
+  .explore-info a,
   .contact a {
-    font-size: 12px;
+    font-size: 8px;
   }
-  
+
   .btn-talk {
     padding: 8px 20px;
     font-size: 12px;
@@ -137,13 +167,46 @@
   display: flex;
   justify-content: center;
 }
+.menu-icon{
+  display: none;
+}
 
+@media (max-width: 1028px) {
+  .main-nav a{
+    font-size: 8px;
+  }
+}
 @media (max-width: 768px) {
   .main-nav {
     display: none;
   }
-  
+  .menu-icon{
+    display: block;
+  }
+
   .header-right {
     display: none;
   }
-} 
+  .header-container{
+    grid-template-columns: 1fr 1fr;
+  }
+  .logo{
+    align-items: flex-start;
+  }
+  .menu-icon{
+    order: 1;
+    display: flex;
+    align-items: flex-end;
+  }
+  .menu-container{
+    display: flex;
+    justify-content: flex-end;
+
+  }
+  .desktop-logo{
+    display: none;
+  }
+  .mobile-logo{
+    display: block;
+  }
+}

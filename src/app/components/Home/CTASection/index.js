@@ -3,6 +3,8 @@
 import Link from 'next/link';
 import './CTASection.css';
 import '../common.css';
+import Image from "next/image";
+import {handleNavigation} from "@/app/utils/scrollUtils";
 
 const CTASection = () => {
   return (
@@ -15,8 +17,8 @@ const CTASection = () => {
             in pharmaceuticals, seafood, or commodities?
           </h2>
           <div className="explore-more">
-            <Link href="/talk" className="about-explore-btn">
-              Let's Talk <span className="arrow">→</span>
+            <Link href="#contact" className="about-explore-btn" onClick={(e) => handleNavigation(e, 'contact')}>
+              Let&#39;s Talk <Image width={16} height={16} alt="arrow" className="arrow" src="/icons/arrow.svg"/>
             </Link>
           </div>
         </div>

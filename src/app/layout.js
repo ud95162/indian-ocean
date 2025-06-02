@@ -23,7 +23,10 @@ export default function RootLayout({ children }) {
       <body className={`${montserrat.variable}`}>
         <Header />
         {children}
+        <div id="contact">
+
         <Footer />
+        </div>
       </body>
     </html>
   );
