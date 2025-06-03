@@ -75,7 +75,7 @@ const PartnerModal = ({ isOpen, onClose }) => {
     <div className="modal-overlay">
       <div className="modal-content">
         <button className="close-button" onClick={onClose}>×</button>
-        <h2>Partner With Us</h2>
+        <h2 className={'partner-title'}>Partner With Us</h2>
         {submitStatus.message && (
           <div className={`submit-status ${submitStatus.type}`}>
             {submitStatus.message}

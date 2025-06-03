@@ -47,7 +47,7 @@ const IndustriesSection = () => {
     },
     {
       id: 4,
-      image: "/images/01.jpg",
+      image: "/images/trad.png",
       alt: "Trading",
       subtitle: "WHAT WE DO",
       title: "TRADING",
@@ -56,7 +56,7 @@ const IndustriesSection = () => {
     },
     {
       id: 5,
-      image: "/images/02.jpg",
+      image: "/images/export.png",
       alt: "Import & Export",
       subtitle: "WHAT WE DO",
       title: "IMPORT & EXPORT",
