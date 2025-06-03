@@ -3,6 +3,7 @@
 import './page.css';
 import {
   HeroSection,
+  CompanyScroll,
   IntroSection,
   AboutSection,
   IndustriesSection,
@@ -15,6 +16,9 @@ export default function Home() {
     <main className="home-page">
       <div id="home">
         <HeroSection />
+      </div>
+      <div id="company-scroll">
+        <CompanyScroll />
       </div>
       <div id="intro">
         <IntroSection />

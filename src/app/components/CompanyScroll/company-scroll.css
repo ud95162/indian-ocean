@@ -1,0 +1,60 @@
+.company-scroll-container {
+  width: 100%;
+  background-color: rgba(0, 21, 57, 0.95);
+  padding: 1.5rem 0;
+  overflow: hidden;
+}
+
+.company-scroll-wrapper {
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+}
+
+.company-scroll-content {
+  display: flex;
+  white-space: nowrap;
+  animation: scroll 40s linear infinite;
+  will-change: transform;
+}
+
+.company-scroll-content:hover {
+  animation-play-state: paused;
+}
+
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(calc(-33.333%));
+  }
+}
+
+.company-name {
+  color: white;
+  font-size: 1.2rem;
+  font-weight: 500;
+  padding: 0 2rem;
+  display: inline-block;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.company-name:not(:last-child)::after {
+  content: "•";
+  position: absolute;
+  right: 0;
+  color: rgba(255, 255, 255, 0.5);
+}
+
+@media (max-width: 768px) {
+  .company-name {
+    font-size: 1rem;
+    padding: 0 1.5rem;
+  }
+  
+  .company-scroll-content {
+    animation-duration: 30s;
+  }
+} 
